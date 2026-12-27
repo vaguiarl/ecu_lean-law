@@ -1,0 +1,31 @@
+# Lean / Lake build outputs
+.lake/
+build/
+
+# OS / Editor artifacts
+.DS_Store
+~$*
+*.swp
+*~
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+
+# Copyrighted third-party source PDFs and raw extracted full texts
+# (Users download the official Defensoría Pública PDF directly; see README.md)
+sources/*.pdf
+sources/*raw.txt
+sources/*.json
+sources/chunks/
+
+# Large INEC raw & processed microdata (2+ GB; download from ecuadorencifras.gob.ec)
+empirical/data/
+empirical/processed/
+empirical/tmp/
+
+# Superseded/local working drafts
+empirical/Model_Free_Labor_Law_Inefficiencies_Ecuador_2026_Working_Paper.docx
+empirical/Evidencia_Empirica_y_Costo_Economico_Ley_Laboral_Ecuador_2026.pdf
+empirical/Debugging_Labor_Laws_Ecuador_2026_Working_Paper.docx

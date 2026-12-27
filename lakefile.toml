@@ -1,0 +1,10 @@
+name = "ecuador-labor-law"
+version = "0.1.0"
+defaultTargets = ["EcuadorLaborLaw", "ecuador-labor-law"]
+
+[[lean_lib]]
+name = "EcuadorLaborLaw"
+
+[[lean_exe]]
+name = "ecuador-labor-law"
+root = "Main"

@@ -1,0 +1,12 @@
+import EcuadorLaborLaw.Core
+import EcuadorLaborLaw.Constitution
+import EcuadorLaborLaw.Contracts
+import EcuadorLaborLaw.WagesAndBenefits
+import EcuadorLaborLaw.TerminationAndPensions
+import EcuadorLaborLaw.ReformConstitutionalAudit
+import EcuadorLaborLaw.LegalImplications
+import EcuadorLaborLaw.ModelFreeInefficiencies
+import EcuadorLaborLaw.SocialSecurityAndCollectiveInefficiencies
+import EcuadorLaborLaw.Tests
+import EcuadorLaborLaw.Corpus.AllArticles
+import EcuadorLaborLaw.Corpus.WholeCodeAudit
