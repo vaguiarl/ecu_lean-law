@@ -8,7 +8,9 @@
 
 **Machine-checked line-by-line formalization of the entire *Código del Trabajo* of Ecuador (all 663 articles, updated through Suplemento del Registro Oficial No. 286, May 18, 2026), constitutional hierarchy (2008 CRE), and linked social-security/tax rules — paired with quasi-experimental empirical quantification on INEC 2006–2026 microdata.**
 
-Companion working paper: ***Debugging Labor Laws: Model-Free Statutory Inefficiencies and Administrative Evidence from Ecuador*** — Víctor Aguiar, Hugo Aguiar, and Cindy Aguiar ([paper/Debugging_Labor_Laws_Ecuador_2026_Working_Paper.docx](paper/Debugging_Labor_Laws_Ecuador_2026_Working_Paper.docx)).
+- **Interactive Online Lean 4 Explorer (All 663 Articles, EN/ES):** https://vaguiarl.github.io/ecu_lean-law/
+- **Companion Working Paper (.docx):** [paper/Debugging_Labor_Laws_Ecuador_2026_Working_Paper.docx](paper/Debugging_Labor_Laws_Ecuador_2026_Working_Paper.docx) — Víctor Aguiar, Hugo Aguiar, and Cindy Aguiar
+- **Substack Essays (Ready-to-Publish Markdown):** [English](substack/debugging_labor_laws_substack_en.md) · [Español](substack/depurando_leyes_laborales_substack_es.md)
 
 ---
 
